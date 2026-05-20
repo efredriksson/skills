@@ -1,0 +1,9 @@
+{
+  "name": "writing",
+  "version": "0.1.0",
+  "description": "Technical writing workflow and code-comment discipline",
+  "author": {
+    "name": "Emil Fredriksson",
+    "email": "fredrikssonemil@hotmail.com"
+  }
+}

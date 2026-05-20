@@ -1,0 +1,9 @@
+{
+  "name": "teal",
+  "version": "0.1.0",
+  "description": "Teal style conventions and Busted test-runner guidance",
+  "author": {
+    "name": "Emil Fredriksson",
+    "email": "fredrikssonemil@hotmail.com"
+  }
+}

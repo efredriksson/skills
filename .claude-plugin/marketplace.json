@@ -1,0 +1,32 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "efredriksson-skills",
+  "description": "Emil's personal skill bundles for Claude Code",
+  "owner": {
+    "name": "Emil Fredriksson",
+    "email": "fredrikssonemil@hotmail.com"
+  },
+  "plugins": [
+    {
+      "name": "teal",
+      "description": "Teal style conventions and Busted test-runner guidance",
+      "author": { "name": "Emil Fredriksson" },
+      "category": "development",
+      "source": "./plugins/teal"
+    },
+    {
+      "name": "writing",
+      "description": "Technical writing workflow and code-comment discipline",
+      "author": { "name": "Emil Fredriksson" },
+      "category": "productivity",
+      "source": "./plugins/writing"
+    },
+    {
+      "name": "engineering",
+      "description": "Language-agnostic engineering: code design, naming style, instrument-first debugging, input minimization",
+      "author": { "name": "Emil Fredriksson" },
+      "category": "development",
+      "source": "./plugins/engineering"
+    }
+  ]
+}

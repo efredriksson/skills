@@ -1,0 +1,9 @@
+{
+  "name": "engineering",
+  "version": "0.1.0",
+  "description": "Language-agnostic engineering: code design, naming style, instrument-first debugging, input minimization",
+  "author": {
+    "name": "Emil Fredriksson",
+    "email": "fredrikssonemil@hotmail.com"
+  }
+}
